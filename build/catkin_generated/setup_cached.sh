@@ -8,6 +8,7 @@
 
 # modified environment variables
 export CMAKE_PREFIX_PATH="/u/snehab/FRI_2/RoboDex/devel:$CMAKE_PREFIX_PATH"
+export LD_LIBRARY_PATH="/u/snehab/FRI_2/RoboDex/devel/lib:$LD_LIBRARY_PATH"
 export PWD='/u/snehab/FRI_2/RoboDex/build'
 export ROSLISP_PACKAGE_DIRECTORIES='/u/snehab/FRI_2/RoboDex/devel/share/common-lisp'
 export ROS_PACKAGE_PATH="/u/snehab/FRI_2/RoboDex/src:$ROS_PACKAGE_PATH"

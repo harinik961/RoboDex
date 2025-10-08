@@ -1,2 +1,2 @@
-
+beginner_tutorials
 -DCATKIN_DEVEL_PREFIX=/u/snehab/FRI_2/RoboDex/devel -DCMAKE_INSTALL_PREFIX=/u/snehab/FRI_2/RoboDex/install -G Unix Makefiles
